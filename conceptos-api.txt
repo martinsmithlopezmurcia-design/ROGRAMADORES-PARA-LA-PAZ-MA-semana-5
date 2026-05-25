@@ -1,0 +1,4 @@
+esta ruta hace que el servidor pueda recibir respuestas de los usuarios, habiendo la pagina interactiva con el usuario. También devuelve una respuesta en formato JSON diciendo que el reporte fue recibido, junto con el mismo mensaje que la persona envió. Es una forma sencilla de confirmar que el servidor recibió los datos.
+
+
+En una aplicación comunitaria podría servir, por ejemplo, para que los vecinos envíen avisos sobre problemas en el barrio, como una luz dañada o una fuga de agua. También podría usarse para recibir sugerencias, quejas o propuestas, y así tener un canal directo entre la comunidad y quienes tienen el liderazgo de la comunidad.

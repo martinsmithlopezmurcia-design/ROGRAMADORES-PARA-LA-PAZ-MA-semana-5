@@ -1,0 +1,8 @@
+Las APIS ayudarían a la conexión de  manera organiza y segura 
+del servidor con el usuario. También haría que las personas 
+podrían participar de manera activa en la pagina web, 
+guardando la información para que pueda ser revisada y se 
+pueda realizar las actividades correspondientes dependiendo 
+la información, por ejemplo: reportes, sugerencias y alertas. 
+Esto hace que la comunidad sea mas organizada, activa y participativa
+en las diferentes actividades de la comunidad.

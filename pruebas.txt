@@ -1,0 +1,5 @@
+http://localhost:3000: muestra que se ejecuta en el puerto 3000 y aparece un mensaje Servidor activo
+
+http://localhost:3000/saludo: Al momento de activarlo, nos direcciona a una ruta y aparece un mensaje Hola comunidad
+
+http://localhost:3000/mensaje/juan: Al momento de activarlo, nos direcciona a una ruta y aparece un mensaje Hola juan
